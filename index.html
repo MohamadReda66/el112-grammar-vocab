@@ -244,7 +244,7 @@ body { font-family: "Segoe UI", Roboto, Arial, sans-serif; margin: 0; color: #0f
             var opts = q.opts.map(function (o, i) {
                 var cls = '';
                 if (done) cls = i === q.ans ? ' is-ok' : (i === picked ? ' is-bad' : ' is-dim');
-                var inner = '<span class="el112-k">' + 'ABC'[i] + '</span><span>' + (done ? wordsHTML(o) : esc(o)) + '</span>';
+                var inner = '<span class="el112-k">' + 'ABCD'[i] + '</span><span>' + (done ? wordsHTML(o) : esc(o)) + '</span>';
                 var head = done
                     ? '<div class="el112-sel">' + inner + '</div>'
                     : '<button type="button" class="el112-sel" data-opt="' + esc(key) + '" data-i="' + i + '">' + inner + '</button>';
